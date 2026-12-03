@@ -61,3 +61,8 @@ That's the minimal version. Before running this for real: The details below appl
 **Account & key**
 
 **Nonprofit Domain Onboarding Domain Ownership Nonprofit Types:** Your key comes from the [Infrai console](https://infrai.cc) (Google/GitHub); one key, one bill, no SDK to install for any of it. Full account & top-up guide: https://docs.infrai.cc.
+
+## Common questions
+
+**Why is there no client library in the dependencies?**  
+One is not needed: `dns.domain.get` is a single HTTPS call inside `src/infrai_client.ts`, and `npx tsx` is the only tooling involved. For a nonprofit domain onboarding example that is the entire dependency story.
